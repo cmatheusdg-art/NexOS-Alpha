@@ -1,0 +1,13 @@
+#!/bin/sh
+set -e
+# Google Chrome is proprietary. Download the official stable .deb at build time.
+ARCH="$(dpkg --print-architecture)"
+if [ "$ARCH" = "amd64" ]; then
+  cd /tmp
+  wget -q -O google-chrome-stable.deb https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+  apt-get update
+  apt-get install -y ./google-chrome-stable.deb
+  rm -f google-chrome-stable.deb
+else
+  echo "Skipping Google Chrome: official Linux package is amd64 only."
+fi

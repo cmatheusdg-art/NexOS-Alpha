@@ -1,0 +1,3 @@
+function launch(cmd){const map={'google-chrome-stable':'google-chrome-stable','thunar':'thunar','xfce4-terminal':'xfce4-terminal','xfce4-power-manager-settings':'xfce4-power-manager-settings'};alert('En la versión Alpha, abre "'+(map[cmd]||cmd)+'" desde el menú de aplicaciones de XFCE. El navegador puede iniciarse desde el acceso Google Chrome si quedó instalado.')}
+function tick(){const d=new Date();document.getElementById('clock').textContent=d.toLocaleTimeString('es',{hour:'2-digit',minute:'2-digit'});document.getElementById('date').textContent=d.toLocaleDateString('es',{weekday:'short',day:'2-digit',month:'short'});}
+tick();setInterval(tick,1000);

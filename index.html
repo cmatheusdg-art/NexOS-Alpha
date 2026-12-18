@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NexOS Alpha</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wallpaper"></div>
+<header class="top"><span class="brand">🌴 NexOS <small>ALPHA</small></span><span id="clock">--:--</span></header>
+<main>
+  <section class="welcome glass">
+    <div class="moonmark">🌴</div>
+    <div><p class="eyebrow">BIENVENIDO A</p><h1>NexOS</h1><p>Un nuevo horizonte para tu computadora.</p></div>
+  </section>
+  <section class="grid">
+    <article class="glass tile"><h2>⚙ Sistema</h2><p>Escritorio ligero basado en Debian y XFCE.</p><span class="tag">Alpha preview</span></article>
+    <article class="glass tile"><h2>🌐 Navegador</h2><p>Abre Google Chrome si está instalado.</p><button onclick="launch('google-chrome-stable')">Abrir Chrome</button></article>
+    <article class="glass tile"><h2>📁 Archivos</h2><p>Explora tus carpetas y documentos.</p><button onclick="launch('thunar')">Abrir archivos</button></article>
+    <article class="glass tile"><h2>⌨ Terminal</h2><p>Herramientas avanzadas del sistema.</p><button onclick="launch('xfce4-terminal')">Abrir terminal</button></article>
+    <article class="glass tile"><h2>🔋 Energía</h2><p>Configura el comportamiento de energía desde XFCE.</p><button onclick="launch('xfce4-power-manager-settings')">Ajustes de energía</button></article>
+    <article class="glass tile"><h2>🎨 Personalización</h2><p>Colores violeta, rosa y modo nocturno.</p><button onclick="alert('La personalización avanzada llegará en una próxima alfa.')">Personalizar</button></article>
+  </section>
+  <p class="note">Esta pantalla es una vista previa. Los ajustes de hardware se realizan mediante las herramientas reales de Linux.</p>
+</main>
+<footer class="dock"><span class="start">🌴</span><span>◉</span><span>📁</span><span>🌐</span><span>⚙</span><span class="spacer"></span><span>⌁ Wi‑Fi</span><span>🔊</span><span>🔋</span><span id="date"></span></footer>
+<script src="app.js"></script>
+</body></html>
